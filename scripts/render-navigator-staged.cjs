@@ -31,10 +31,21 @@ function destination(section) {
 function step(number, category, title, content) {
   return `<section class="guide-step" aria-labelledby="step-${number}-heading"><div class="guide-step-number" aria-hidden="true">${String(number).padStart(2, '0')}</div><div><p class="eyebrow">${category}</p><h2 id="step-${number}-heading">${escape(title)}</h2>${content}</div></section>`;
 }
+function renderOfficialSections(state, federalContent) {
+  const sections = state.sections.map((section, i) => {
+    const source = state.official_sources[section.source];
+    if (!source || !section.text.trim()) throw new Error("Missing section evidence for " + state.state_code);
+    return step(i === 0 ? 1 : i + 2, escape(state.state), section.title,
+      '<p>' + escape(section.text) + '</p><div class="official-actions"><a class="official-action" href="' +
+      escape(source.url) + '">' + escape(source.title) + '</a></div>');
+  });
+  sections.splice(1, 0, step(2, 'Federal EIN', 'Check whether you need an EIN', federalContent));
+  return sections.join('\n');
+}
 function renderGuide(state, federal, { publicGuide = false } = {}) {
   if (publicGuide) {
     if (state.publication_status !== 'published' || state.public_url !== `/business-registration/${state.slug}/`) throw new Error('A public guide requires an activated state route.');
-    for (const field of ['filing_authority', 'official_business_portal', 'name_search', 'state_registration', 'tax_authority', 'tax_registration', 'licenses_permits', 'employer_registration', 'unemployment_insurance', 'workers_compensation', 'ongoing_reporting', 'registered_agent', 'trade_name']) {
+    if (!state.sections) for (const field of ['filing_authority', 'official_business_portal', 'name_search', 'state_registration', 'tax_authority', 'tax_registration', 'licenses_permits', 'employer_registration', 'unemployment_insurance', 'workers_compensation', 'ongoing_reporting', 'registered_agent', 'trade_name']) {
       if (state[field].requirements.some(claim => claim.status !== 'VERIFIED')) throw new Error(`Unreviewed public claim: ${state.state_code} ${field}`);
     }
   } else if (state.publication_status !== 'coming_soon' || state.public_url) {
@@ -100,10 +111,11 @@ function renderGuide(state, federal, { publicGuide = false } = {}) {
     <section class="navigator-shell guide-intro-grid" aria-labelledby="guide-start-heading">
       <div><h2 id="guide-start-heading">Start with the sequence, then verify what applies.</h2>
       <p>Structure, activities, employees and location determine the registrations that apply. Complete the applicable actions with the responsible agency.</p>
-      ${destination(state.official_business_portal)}</div>
+      ${state.sections ? '<p><strong>Official Resources Available</strong></p><p>' + escape(state.limits) + '</p>' : destination(state.official_business_portal)}</div>
       <aside class="guide-summary" aria-labelledby="guide-summary-heading"><h2 id="guide-summary-heading">Before you begin</h2><ol><li>Clarify ownership and structure.</li><li>Gather the proposed name and address.</li><li>Identify activities and operating locations.</li><li>Know whether you expect to hire employees.</li><li>Keep filing and registration confirmations.</li></ol></aside>
     </section>
     <div class="registration-guide">
+      ${state.sections ? renderOfficialSections(state, federalContent) : `
       ${step(1, 'Structure', 'Understand your business structure', destination(state.filing_authority))}
       ${step(2, 'Name', 'Search the proposed business name', destination(state.name_search))}
       ${step(3, 'State Filing', `Complete the applicable ${state.state} filing`, destination(state.state_registration))}
@@ -115,7 +127,9 @@ function renderGuide(state, federal, { publicGuide = false } = {}) {
       ${step(9, 'Trade Name', 'Check trade, fictitious or assumed names', destination(state.trade_name))}
       ${step(10, 'Ongoing Requirements', `Track ongoing ${state.state} requirements`, destination(state.ongoing_reporting) + '<p class="guide-note">Record the applicable deadlines, agency accounts, responsible person and official sources. Review current instructions before filing.</p>')}
       ${step(11, 'Final Review', 'Questions to verify before operating', '<ul><li>Has the correct formation or foreign-authority filing been completed?</li><li>Which tax accounts, professional or activity licenses and local permits apply?</li><li>Are employer registration, reporting and coverage ready?</li><li>Which entity-specific reports and renewals need calendar reminders?</li></ul>' + (publicGuide ? '' : (portalReviewNotes[state.state_code] ? `<p class="guide-note"><strong>Portal review note:</strong> ${escape(portalReviewNotes[state.state_code])}</p>` : '') + '<h3>Activation blockers for this review draft</h3><ul>' + state.unresolved_items.map(x => `<li>${escape(x)}</li>`).join('') + '</ul>'))}
-      ${step(12, 'Educational Notice', 'Verify current requirements with the responsible agency', `<p>This is general educational navigation, not legal, tax, accounting, employment or licensing advice. NINZ does not submit government applications and is not affiliated with ${name}, the IRS or other government agencies.</p><p>Confirm current forms, deadlines, fees and exceptions directly with the responsible agency. A verified general rule does not establish that it applies to every business.</p>${publicGuide ? '' : '<p><strong>Review status:</strong> unresolved research and link checks are listed above. Publication remains Coming Soon.</p>'}`)}
+      `}
+      ${state.sections ? step(state.sections.length + 2, 'Before filing', 'Confirm the details for your business', '<p>Check the proposed name and any trade name, registered agent or office, state tax accounts, and reporting or renewal dates for your entity. Before hiring, confirm withholding, unemployment insurance and workers’ compensation with the responsible agencies. Ask the city or county about zoning and activity permits for each location.</p><p>Additional details may depend on your specific business circumstances. Visit the official agency website to confirm applicable requirements before proceeding.</p><a class="official-action" href="' + escape(state.official_sources[0].url) + '">' + escape(state.official_sources[0].title) + '</a>') : ''}
+      ${step(state.sections ? state.sections.length + 3 : 12, 'Educational Notice', 'Verify current requirements with the responsible agency', `<p>This is general educational navigation, not legal, tax, accounting, employment or licensing advice. NINZ does not submit government applications and is not affiliated with ${name}, the IRS or other government agencies.</p><p>Confirm current forms, deadlines, fees and exceptions directly with the responsible agency. A verified general rule does not establish that it applies to every business.</p>${publicGuide ? '' : '<p><strong>Review status:</strong> unresolved research and link checks are listed above. Publication remains Coming Soon.</p>'}`)}
       <section class="source-register" aria-labelledby="official-sources-heading"><h2 id="official-sources-heading">Official sources and evidence</h2><ul>${sources.map(s => `<li id="source-${escape(s.source_id)}"><a href="${escape(s.url)}">${escape(s.title)}</a> (${escape(s.authority)}). <strong>${escape(s.source_id)}</strong>. Checked ${escape(s.last_checked)}.${publicGuide ? '' : ` Evidence: ${escape(s.evidence_method)}. Link: ${escape(s.link_status || 'unchecked')}.${s.evidence_note ? ' ' + escape(s.evidence_note) : ''}`}</li>`).join('\n')}</ul></section>
     </div>
   </main>

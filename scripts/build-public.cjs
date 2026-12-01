@@ -2,6 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const { renderPublicGuide } = require('./render-navigator-staged.cjs');
 // Explicit publication flags override the legacy resource launch status.
 function isActive(record) {
   return record.active !== false && record.is_active !== false &&
@@ -37,7 +38,7 @@ function buildPublic(sourceRoot, outputRoot) {
   const publicStates = data.states.filter(s => s.publication_status === 'published');
   for (const s of publicStates) {
     if (!/^[a-z]+(?:-[a-z]+)*$/.test(s.slug) || s.public_url !== `/business-registration/${s.slug}/`) throw new Error('Invalid published state route.');
-    if (!fs.existsSync(path.join(sourceRoot, 'business-registration', s.slug, 'index.html'))) throw new Error(`Published guide missing: ${s.slug}`);
+    if (!s.sections && !fs.existsSync(path.join(sourceRoot, 'business-registration', s.slug, 'index.html'))) throw new Error(`Published guide missing: ${s.slug}`);
   }
   fs.rmSync(outputRoot, { recursive: true, force: true });
   fs.mkdirSync(outputRoot, { recursive: true });
@@ -66,11 +67,19 @@ function buildPublic(sourceRoot, outputRoot) {
   const navigator = path.join(outputRoot, 'business-registration');
   fs.mkdirSync(navigator);
   fs.copyFileSync(path.join(sourceRoot, 'business-registration/index.html'), path.join(navigator, 'index.html'));
-  for (const state of publicStates) fs.cpSync(path.join(sourceRoot, 'business-registration', state.slug), path.join(navigator, state.slug), { recursive: true });
+  for (const state of publicStates) {
+    const destination = path.join(navigator, state.slug);
+    if (state.sections) {
+      fs.mkdirSync(destination);
+      fs.writeFileSync(path.join(destination, 'index.html'), renderPublicGuide(state, data.federal_modules[state.ein_module]));
+    } else {
+      fs.cpSync(path.join(sourceRoot, 'business-registration', state.slug), destination, { recursive: true });
+    }
+  }
   // Keep the Navigator browser contract while excluding internal review records.
   data.states = data.states.map(s => s.state_code === 'OK' ? s : ({
     state: s.state, state_code: s.state_code, slug: s.slug,
-    publication_status: s.publication_status, public_url: s.public_url
+    publication_status: s.publication_status, public_url: s.public_url, availability: s.availability
   }));
   fs.writeFileSync(path.join(outputRoot, 'assets/business-registration-data.js'), `(function () { "use strict"; window.NINZ_BUSINESS_REGISTRATION = ${JSON.stringify(data, null, 2)}; }());\n`);
   return outputRoot;

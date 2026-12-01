@@ -1,5 +1,7 @@
 # Five-State Activation Runbook — Not Authorized for Production
 
+**November 30, 2026 nationwide publication policy.** The October instructions below document the historical cohort. For the nationwide expansion, project-level authorization covers publication of verified guides after essential checks. Use Guide Available for a full guide, Official Resources Available for useful state guidance with verified government referrals and disclosed limits, and Coming Soon while essential research is incomplete. Omit unsupported legal details. Refer readers to the appropriate verified agency when a filing screen, exception or local rule needs confirmation. Agency silence supplies no evidence and does not hold up qualified states. Use monthly batch link checks, quarterly regulatory review, and review known changes and visitor corrections as received. State records in the Navigator data identify the sources, review date and limitations for each new guide.
+
 This continues the twelve activation gates in `business-registration-phase-4-architecture.md`. The October 4, 2026 package prepares review drafts; it does not authorize publishing Texas, Kansas, Arkansas, Missouri or Colorado. Nina retains production approval. No merge into the production/default branch, deployment, filing or account registration belongs to this implementation session.
 
 ## Current publication boundary
