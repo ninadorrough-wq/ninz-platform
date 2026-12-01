@@ -1,5 +1,5 @@
 window.NINZ_FREE_RESOURCES = {
-  "version": "free-resources-expansion-2026-10-04",
+  "version": "printable-resources-release-2026-11-30",
   "public_name": "NINZ Free Resources",
   "public_positioning": "Practical checklists, worksheets, and templates to help you learn, organize, plan, and take your next business step.",
   "default_access_model": "instant_access",
@@ -2249,27 +2249,18 @@ window.NINZ_FREE_RESOURCES = {
       ],
       "category": "Online Presence",
       "resource_type": "Checklist",
-      "status": "review_candidate",
-      "publication_status": "unpublished",
+      "status": "published",
+      "publication_status": "published",
       "access_model": "instant_access",
       "public_url": "resources/ai-aeo-geo-visibility-checklist/",
-      "primary_format": "web",
+      "primary_format": "printable_pdf",
       "formats_available": [
         {
-          "format": "web",
-          "status": "built_review_candidate"
-        },
-        {
-          "format": "fillable_pdf",
-          "status": "built_review_candidate"
-        },
-        {
           "format": "printable_pdf",
-          "status": "built_review_candidate"
+          "status": "published"
         }
       ],
       "download_paths": {
-        "fillable_pdf": "assets/downloads/NINZ_AI_AEO_GEO_Visibility_Checklist_Digital_v1.0.pdf",
         "printable_pdf": "assets/downloads/NINZ_AI_AEO_GEO_Visibility_Checklist_Print_v1.0.pdf"
       },
       "version": "1.0",
@@ -2342,27 +2333,18 @@ window.NINZ_FREE_RESOURCES = {
       ],
       "category": "Business Operations",
       "resource_type": "Planner",
-      "status": "review_candidate",
-      "publication_status": "unpublished",
+      "status": "published",
+      "publication_status": "published",
       "access_model": "instant_access",
       "public_url": "resources/business-goals-action-planner/",
-      "primary_format": "web",
+      "primary_format": "printable_pdf",
       "formats_available": [
         {
-          "format": "web",
-          "status": "built_review_candidate"
-        },
-        {
-          "format": "fillable_pdf",
-          "status": "built_review_candidate"
-        },
-        {
           "format": "printable_pdf",
-          "status": "built_review_candidate"
+          "status": "published"
         }
       ],
       "download_paths": {
-        "fillable_pdf": "assets/downloads/NINZ_Business_Goals_Action_Planner_Digital_v1.0.pdf",
         "printable_pdf": "assets/downloads/NINZ_Business_Goals_Action_Planner_Print_v1.0.pdf"
       },
       "version": "1.0",
@@ -2435,27 +2417,18 @@ window.NINZ_FREE_RESOURCES = {
       ],
       "category": "Business Operations",
       "resource_type": "Journal",
-      "status": "review_candidate",
-      "publication_status": "unpublished",
+      "status": "published",
+      "publication_status": "published",
       "access_model": "instant_access",
       "public_url": "resources/business-journal/",
-      "primary_format": "web",
+      "primary_format": "printable_pdf",
       "formats_available": [
         {
-          "format": "web",
-          "status": "built_review_candidate"
-        },
-        {
-          "format": "fillable_pdf",
-          "status": "built_review_candidate"
-        },
-        {
           "format": "printable_pdf",
-          "status": "built_review_candidate"
+          "status": "published"
         }
       ],
       "download_paths": {
-        "fillable_pdf": "assets/downloads/NINZ_Business_Journal_Digital_v1.0.pdf",
         "printable_pdf": "assets/downloads/NINZ_Business_Journal_Print_v1.0.pdf"
       },
       "version": "1.0",
@@ -2512,27 +2485,18 @@ window.NINZ_FREE_RESOURCES = {
       ],
       "category": "Business Operations",
       "resource_type": "Calendar",
-      "status": "review_candidate",
-      "publication_status": "unpublished",
+      "status": "published",
+      "publication_status": "published",
       "access_model": "instant_access",
       "public_url": "resources/business-calendar/",
-      "primary_format": "web",
+      "primary_format": "printable_pdf",
       "formats_available": [
         {
-          "format": "web",
-          "status": "built_review_candidate"
-        },
-        {
-          "format": "fillable_pdf",
-          "status": "built_review_candidate"
-        },
-        {
           "format": "printable_pdf",
-          "status": "built_review_candidate"
+          "status": "published"
         }
       ],
       "download_paths": {
-        "fillable_pdf": "assets/downloads/NINZ_Business_Calendar_Digital_v1.0.pdf",
         "printable_pdf": "assets/downloads/NINZ_Business_Calendar_Print_v1.0.pdf"
       },
       "version": "1.0",
@@ -2605,27 +2569,18 @@ window.NINZ_FREE_RESOURCES = {
       ],
       "category": "Business Operations",
       "resource_type": "Organizer",
-      "status": "review_candidate",
-      "publication_status": "unpublished",
+      "status": "published",
+      "publication_status": "published",
       "access_model": "instant_access",
       "public_url": "resources/small-business-bookkeeping-basics-organizer/",
-      "primary_format": "web",
+      "primary_format": "printable_pdf",
       "formats_available": [
         {
-          "format": "web",
-          "status": "built_review_candidate"
-        },
-        {
-          "format": "fillable_pdf",
-          "status": "built_review_candidate"
-        },
-        {
           "format": "printable_pdf",
-          "status": "built_review_candidate"
+          "status": "published"
         }
       ],
       "download_paths": {
-        "fillable_pdf": "assets/downloads/NINZ_Small_Business_Bookkeeping_Basics_Organizer_Digital_v1.0.pdf",
         "printable_pdf": "assets/downloads/NINZ_Small_Business_Bookkeeping_Basics_Organizer_Print_v1.0.pdf"
       },
       "version": "1.0",

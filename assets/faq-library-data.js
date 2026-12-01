@@ -32102,6 +32102,3106 @@ window.NINZ_FAQ_LIBRARY = {
       "organization_reference": "https://ninz.me/#organization",
       "verification_status": "source_review_complete_branch_staged",
       "verification_notes": "Approved cluster gap identified in October 4 audit. Sources checked; NINZ suggestions distinguished from obligations. Staged on the working branch; not deployed."
+    },
+    {
+      "faq_id": "OPS-012",
+      "question": "How Long Should I Keep My Small-Business Records?",
+      "slug": "how-long-should-i-keep-my-small-business-records",
+      "category": "Business Growth & Operations",
+      "category_slug": "business-growth-operations",
+      "subcategory": "Start with the record and its purpose",
+      "topic_tags": [
+        "How Long Should I Keep My Small-Business Records",
+        "Start with the record and its purpose",
+        "Keep special records separately",
+        "Create a practical retention list"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "There is no single retention period for every business record. Many ordinary federal income-tax records have a three-year baseline, but longer periods apply in important situations. Employment, property, state-law, insurance, and contractual records need separate review before disposal.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Start with the record and its purpose"
+        },
+        {
+          "type": "paragraph",
+          "text": "IRS guidance generally calls for three years for ordinary income-tax records, with exceptions. Examples include six years for certain substantial income omissions, seven years for certain bad-debt or worthless-security claims, and indefinite retention for unfiled or fraudulent returns. These periods are tied to filing and other events, not simply the document date."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Keep special records separately"
+        },
+        {
+          "type": "paragraph",
+          "text": "Employment-tax records generally need at least four years after the tax becomes due or is paid, whichever is later. Property records may be needed through the limitations period for the year of disposal. Other business obligations can require longer retention."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Create a practical retention list"
+        },
+        {
+          "type": "paragraph",
+          "text": "List each record type, its owner, storage location, applicable retention trigger, and planned review date. Have a qualified professional check the schedule. Suspend routine disposal when a dispute, investigation, or other preservation obligation applies."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Everything can be shredded after three years.",
+          "explanation": "Different records and circumstances can require longer retention."
+        },
+        {
+          "title": "Scanning a record decides how long to keep it.",
+          "explanation": "The storage format does not establish the retention period."
+        }
+      ],
+      "related_faq_ids": [
+        "OPS-002",
+        "OPS-004",
+        "OPS-007"
+      ],
+      "related_guide_ids": [
+        "guide-small-business-bookkeeping-basics"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "guide-small-business-bookkeeping-basics",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "A folder becomes easier to manage when it has a retention rule and a responsible person, not just a year in its name.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "retention-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "How long should I keep records?",
+          "source_publisher": "IRS",
+          "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "How long should I keep records?. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-operations"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "How Long Should I Keep My Small-Business Records",
+        "Start with the record and its purpose",
+        "Keep special records separately",
+        "Create a practical retention list"
+      ],
+      "keywords": [
+        "How Long Should I Keep My Small-Business Records",
+        "Start with the record and its purpose",
+        "Keep special records separately",
+        "Create a practical retention list"
+      ],
+      "meta_title": "How Long Should I Keep My Small-Business Records? | NINZ FAQ",
+      "meta_description": "There is no single retention period for every business record.",
+      "canonical_url": "https://ninz.me/faq/business-growth-operations/how-long-should-i-keep-my-small-business-records/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Growth & Operations",
+        "How Long Should I Keep My Small-Business Records?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-026",
+      "question": "What Is the Difference Between an Employee and an Independent Contractor?",
+      "slug": "what-is-the-difference-between-an-employee-and-an-independent-contractor",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Look at control and independence",
+      "topic_tags": [
+        "What Is the Difference Between an Employee and an Independent Contractor",
+        "Look at control and independence",
+        "Check the correct legal test",
+        "Resolve uncertainty before onboarding"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "The difference depends on the actual working relationship and the law being applied, not just the contract label or payment form. Tax, wage-and-hour, unemployment, and state-law tests can differ. Review the facts before treating a worker as an independent contractor.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Look at control and independence"
+        },
+        {
+          "type": "paragraph",
+          "text": "For federal employment taxes, the IRS considers behavioral control, financial control, and the type of relationship. Review how the work is directed, who supplies resources, financial arrangements, and whether the relationship is ongoing. No single factor settles every case."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check the correct legal test"
+        },
+        {
+          "type": "paragraph",
+          "text": "Federal wage-and-hour law uses an economic-reality analysis. DOL announced a revised rule in November 2026 with an effective date of January 22, 2027. As of this FAQ review, that future effective date has not arrived. The rule does not replace the IRS test or preempt state and local classification laws."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Resolve uncertainty before onboarding"
+        },
+        {
+          "type": "paragraph",
+          "text": "Write down the proposed duties and actual arrangement, then review them with a qualified employment or tax professional. The IRS offers Form SS-8 for certain federal tax classification determinations. Revisit classification when the working relationship changes."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "A signed contractor agreement settles classification.",
+          "explanation": "The actual relationship still matters."
+        },
+        {
+          "title": "Issuing a 1099 makes someone a contractor.",
+          "explanation": "An information return does not determine legal worker status."
+        }
+      ],
+      "related_faq_ids": [
+        "BUS-030",
+        "BUS-032",
+        "BUS-014"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Decide how the work will actually operate before choosing the paperwork.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "worker-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Independent contractor (self-employed) or employee?",
+          "source_publisher": "IRS",
+          "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Independent contractor (self-employed) or employee?. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        },
+        {
+          "source_id": "dol2026-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "2026 Employee or Independent Contractor Final Rule",
+          "source_publisher": "U.S. Department of Labor",
+          "source_url": "https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "2026 Employee or Independent Contractor Final Rule. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-01-21",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "What Is the Difference Between an Employee and an Independent Contractor",
+        "Look at control and independence",
+        "Check the correct legal test",
+        "Resolve uncertainty before onboarding"
+      ],
+      "keywords": [
+        "What Is the Difference Between an Employee and an Independent Contractor",
+        "Look at control and independence",
+        "Check the correct legal test",
+        "Resolve uncertainty before onboarding"
+      ],
+      "meta_title": "What Is the Difference Between an Employee and an Independent Contractor? | NINZ FAQ",
+      "meta_description": "The difference depends on the actual working relationship and the law being applied, not just the contract label or payment form.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/what-is-the-difference-between-an-employee-and-an-independent-contractor/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "What Is the Difference Between an Employee and an Independent Contractor?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "OPS-013",
+      "question": "Does My Small Business Need an Emergency or Disaster Plan?",
+      "slug": "does-my-small-business-need-an-emergency-or-disaster-plan",
+      "category": "Business Growth & Operations",
+      "category_slug": "business-growth-operations",
+      "subcategory": "Understand the legal starting point",
+      "topic_tags": [
+        "Does My Small Business Need an Emergency or Disaster Plan",
+        "Understand the legal starting point",
+        "Plan for people first",
+        "Prepare for a business interruption"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "A practical emergency plan is useful even for a very small business. Some workplaces must have an emergency action plan under applicable OSHA standards. Separate immediate protection of people from continuity planning for keeping essential business activities operating.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Understand the legal starting point"
+        },
+        {
+          "type": "paragraph",
+          "text": "OSHA requires an emergency action plan when a relevant standard requires one. Under 29 CFR 1910.38, covered plans generally must be written, although employers with ten or fewer employees may communicate them orally. State, local, fire, building, and industry requirements may add obligations."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Plan for people first"
+        },
+        {
+          "type": "paragraph",
+          "text": "Where the OSHA rule applies, address emergency reporting, evacuation, accounting for employees, designated contacts, and any assigned critical-operation or rescue duties. Do not assign untrained people to dangerous response work."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Prepare for a business interruption"
+        },
+        {
+          "type": "paragraph",
+          "text": "As a practical continuity exercise, identify essential services, alternate communications, backup access, key suppliers, and who can make decisions if the owner is unavailable. Walk through a realistic scenario, such as losing power during a busy day, and fix unclear responsibilities."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "A small team never needs an emergency plan.",
+          "explanation": "Small size does not remove every planning obligation."
+        },
+        {
+          "title": "Insurance is the whole disaster plan.",
+          "explanation": "Coverage does not tell people how to evacuate or communicate."
+        }
+      ],
+      "related_faq_ids": [
+        "OPS-018",
+        "BUS-035",
+        "AI-061"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "A short plan that people understand is more useful than an elaborate document nobody can find.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "eap-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "29 CFR 1910.38: Emergency action plans",
+          "source_publisher": "OSHA",
+          "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "29 CFR 1910.38: Emergency action plans. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-operations"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "Does My Small Business Need an Emergency or Disaster Plan",
+        "Understand the legal starting point",
+        "Plan for people first",
+        "Prepare for a business interruption"
+      ],
+      "keywords": [
+        "Does My Small Business Need an Emergency or Disaster Plan",
+        "Understand the legal starting point",
+        "Plan for people first",
+        "Prepare for a business interruption"
+      ],
+      "meta_title": "Does My Small Business Need an Emergency or Disaster Plan? | NINZ FAQ",
+      "meta_description": "A practical emergency plan is useful even for a very small business.",
+      "canonical_url": "https://ninz.me/faq/business-growth-operations/does-my-small-business-need-an-emergency-or-disaster-plan/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Growth & Operations",
+        "Does My Small Business Need an Emergency or Disaster Plan?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "OPS-014",
+      "question": "How Can I Tell If My Business Has a Cash-Flow Problem?",
+      "slug": "how-can-i-tell-if-my-business-has-a-cash-flow-problem",
+      "category": "Business Growth & Operations",
+      "category_slug": "business-growth-operations",
+      "subcategory": "Compare dates, not just totals",
+      "topic_tags": [
+        "How Can I Tell If My Business Has a Cash-Flow Problem",
+        "Compare dates, not just totals",
+        "Look for recurring pressure",
+        "Use records to choose the next step"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "A cash-flow problem occurs when available cash and expected collections cannot cover obligations when they come due. Warning signs include repeated payment delays, growing overdue invoices, and using new borrowing or owner deposits to cover routine bills. Profit and cash availability are different.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Compare dates, not just totals"
+        },
+        {
+          "type": "paragraph",
+          "text": "List opening available cash, realistic incoming payments, and payments due over the next several weeks. Include payroll, rent, suppliers, taxes, debt payments, and planned owner withdrawals. A sale that has not been collected cannot pay a bill today."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Look for recurring pressure"
+        },
+        {
+          "type": "paragraph",
+          "text": "As practical warning signs, watch whether you repeatedly postpone bills, rely on one late-paying customer, or have cash tied up in slow-moving inventory. Distinguish a temporary timing gap from prices or costs that repeatedly leave too little cash."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Use records to choose the next step"
+        },
+        {
+          "type": "paragraph",
+          "text": "SBA guidance emphasizes bookkeeping, available cash, receivables, payables, and reconciliation. Discuss persistent shortfalls with an accountant or qualified adviser. Review collections, spending commitments, and realistic scenarios before assuming another loan solves the problem."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "A profitable business cannot run short of cash.",
+          "explanation": "Payment timing and committed obligations can still create a shortage."
+        },
+        {
+          "title": "A large bank balance is all available to spend.",
+          "explanation": "Some of that money may already be needed for upcoming obligations."
+        }
+      ],
+      "related_faq_ids": [
+        "OPS-001",
+        "OPS-003",
+        "OPS-015"
+      ],
+      "related_guide_ids": [
+        "guide-small-business-bookkeeping-basics"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "guide-small-business-bookkeeping-basics",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Put expected receipts and due dates on the same calendar so timing problems become visible early.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "sba-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Manage your business",
+          "source_publisher": "U.S. Small Business Administration",
+          "source_url": "https://www.sba.gov/counseling/manage-your-business/",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Manage your business. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-operations"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "How Can I Tell If My Business Has a Cash-Flow Problem",
+        "Compare dates, not just totals",
+        "Look for recurring pressure",
+        "Use records to choose the next step"
+      ],
+      "keywords": [
+        "How Can I Tell If My Business Has a Cash-Flow Problem",
+        "Compare dates, not just totals",
+        "Look for recurring pressure",
+        "Use records to choose the next step"
+      ],
+      "meta_title": "How Can I Tell If My Business Has a Cash-Flow Problem? | NINZ FAQ",
+      "meta_description": "A cash-flow problem occurs when available cash and expected collections cannot cover obligations when they come due.",
+      "canonical_url": "https://ninz.me/faq/business-growth-operations/how-can-i-tell-if-my-business-has-a-cash-flow-problem/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Growth & Operations",
+        "How Can I Tell If My Business Has a Cash-Flow Problem?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "VIS-023",
+      "question": "Does My Small-Business Website Need to Be Accessible to People With Disabilities?",
+      "slug": "does-my-small-business-website-need-to-be-accessible-to-people-with-disabilities",
+      "category": "Online Presence & Business Visibility",
+      "category_slug": "online-presence-business-visibility",
+      "subcategory": "Distinguish the obligation from a technical checklist",
+      "topic_tags": [
+        "Does My Small-Business Website Need to Be Accessible to People With Disabilities",
+        "Distinguish the obligation from a technical checklist",
+        "Start with important customer journeys",
+        "Keep improvement ongoing"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Businesses covered by ADA Title III must provide equal access to their goods and services, and DOJ guidance applies that obligation to services offered through websites. The precise legal application can vary by jurisdiction and circumstances. Website accessibility also helps customers complete ordinary tasks.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Distinguish the obligation from a technical checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "DOJ describes web accessibility responsibilities for businesses open to the public. WCAG provides useful technical guidance, but do not assume rules or deadlines for state and local government websites automatically apply to a private business."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Start with important customer journeys"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check whether customers can read information, navigate with a keyboard, understand image alternatives, use forms, and access captions. Prioritize tasks such as booking, ordering, paying, and requesting help. Include people using assistive technology when testing."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Keep improvement ongoing"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ask your website provider how accessibility is checked when content or features change. Give customers a clear way to report access problems. An automated scan or purchased widget alone is not proof that every user can complete a task. Seek qualified legal advice for your obligations."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Accessibility only matters for government websites.",
+          "explanation": "Covered private businesses also have ADA responsibilities."
+        },
+        {
+          "title": "Passing one automated scan proves full compliance.",
+          "explanation": "Real customer tasks still need evaluation."
+        }
+      ],
+      "related_faq_ids": [
+        "VIS-018",
+        "VIS-022",
+        "BUS-034"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Test whether someone can finish the task, not just whether a page looks correct.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "webada-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Guidance on Web Accessibility and the ADA",
+          "source_publisher": "U.S. Department of Justice",
+          "source_url": "https://www.ada.gov/resources/web-guidance/",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Guidance on Web Accessibility and the ADA. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "Does My Small-Business Website Need to Be Accessible to People With Disabilities",
+        "Distinguish the obligation from a technical checklist",
+        "Start with important customer journeys",
+        "Keep improvement ongoing"
+      ],
+      "keywords": [
+        "Does My Small-Business Website Need to Be Accessible to People With Disabilities",
+        "Distinguish the obligation from a technical checklist",
+        "Start with important customer journeys",
+        "Keep improvement ongoing"
+      ],
+      "meta_title": "Does My Small-Business Website Need to Be Accessible to People With Disabilities? | NINZ FAQ",
+      "meta_description": "Businesses covered by ADA Title III must provide equal access to their goods and services, and DOJ guidance applies that obligation to services offered through websites.",
+      "canonical_url": "https://ninz.me/faq/online-presence-business-visibility/does-my-small-business-website-need-to-be-accessible-to-people-with-disabilities/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Online Presence & Business Visibility",
+        "Does My Small-Business Website Need to Be Accessible to People With Disabilities?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-027",
+      "question": "Do I Need to Pay Quarterly Estimated Taxes for My Small Business?",
+      "slug": "do-i-need-to-pay-quarterly-estimated-taxes-for-my-small-business",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Estimate the tax, not a flat percentage of sales",
+      "topic_tags": [
+        "Do I Need to Pay Quarterly Estimated Taxes for My Small Business",
+        "Estimate the tax, not a flat percentage of sales",
+        "Use the actual payment schedule",
+        "Review when the business changes"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "You may need estimated tax payments if withholding and credits will not cover enough of your tax during the year. Individuals, including many sole proprietors, partners, and S corporation shareholders, generally consider the $1,000 expected balance-due threshold; corporations generally use $500. Exceptions and additional rules apply.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Estimate the tax, not a flat percentage of sales"
+        },
+        {
+          "type": "paragraph",
+          "text": "Federal estimated payments can cover income and self-employment taxes. Individuals generally use Form 1040-ES. Expected profit, other income, deductions, credits, and withholding affect the calculation. State obligations must be checked separately."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Use the actual payment schedule"
+        },
+        {
+          "type": "paragraph",
+          "text": "The federal schedule has four payment periods, which are not simply four equal calendar quarters. Use current IRS due dates. Uneven income, higher income, and certain occupations can affect the method or required amount."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Review when the business changes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Update the estimate after a major income or expense change. Extra wage withholding may help some owners meet their obligations. Work with a tax professional to evaluate exceptions and underpayment protection; paying at filing time may not eliminate an earlier underpayment penalty."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Every business sends the same quarterly amount.",
+          "explanation": "The calculation depends on the taxpayer and circumstances."
+        },
+        {
+          "title": "A refund at filing means payments were always timely.",
+          "explanation": "Timing can still matter for underpayment penalties."
+        }
+      ],
+      "related_faq_ids": [
+        "BUS-019",
+        "OPS-003",
+        "OPS-012"
+      ],
+      "related_guide_ids": [
+        "guide-small-business-bookkeeping-basics"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "guide-small-business-bookkeeping-basics",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Add a tax-estimate review to your routine instead of waiting until a payment deadline.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "estimated-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Estimated taxes",
+          "source_publisher": "IRS",
+          "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Estimated taxes. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "Do I Need to Pay Quarterly Estimated Taxes for My Small Business",
+        "Estimate the tax, not a flat percentage of sales",
+        "Use the actual payment schedule",
+        "Review when the business changes"
+      ],
+      "keywords": [
+        "Do I Need to Pay Quarterly Estimated Taxes for My Small Business",
+        "Estimate the tax, not a flat percentage of sales",
+        "Use the actual payment schedule",
+        "Review when the business changes"
+      ],
+      "meta_title": "Do I Need to Pay Quarterly Estimated Taxes for My Small Business? | NINZ FAQ",
+      "meta_description": "You may need estimated tax payments if withholding and credits will not cover enough of your tax during the year.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/do-i-need-to-pay-quarterly-estimated-taxes-for-my-small-business/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "Do I Need to Pay Quarterly Estimated Taxes for My Small Business?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-028",
+      "question": "What Business Insurance Do I Need if I Operate From Home?",
+      "slug": "what-business-insurance-do-i-need-if-i-operate-from-home",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Describe the actual exposure",
+      "topic_tags": [
+        "What Business Insurance Do I Need if I Operate From Home",
+        "Describe the actual exposure",
+        "Compare coverage and exclusions",
+        "Separate obligations from preferences"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Homeowners or renters coverage may not adequately cover business property, customers, or business-related liability. Tell a licensed insurance professional what you actually do from home and ask whether an endorsement or separate business policy is appropriate. Required coverage varies by location and activity.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Describe the actual exposure"
+        },
+        {
+          "type": "paragraph",
+          "text": "Explain whether customers visit, you store inventory, handle customer property, use equipment away from home, or depend on business records and systems. Washington insurance-regulator guidance identifies these as areas to discuss rather than assuming a home policy covers them."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Compare coverage and exclusions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ask about business property, liability, interruption of operations, and other coverage relevant to your services. Review limits, deductibles, exclusions, and where coverage applies. A home-business endorsement and a commercial policy do not necessarily protect against the same losses."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Separate obligations from preferences"
+        },
+        {
+          "type": "paragraph",
+          "text": "Employment, vehicle use, professional licensing, a lease, or a client contract may create additional requirements. Check the rules for your state and industry. Keep written confirmation of the activities disclosed to the insurer and review coverage when the business changes."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Working at home means the home policy covers the business.",
+          "explanation": "Business activities may be excluded or have inadequate limits."
+        },
+        {
+          "title": "Forming an LLC replaces insurance.",
+          "explanation": "Entity formation and insurance address different risks."
+        }
+      ],
+      "related_faq_ids": [
+        "BUS-009",
+        "OPS-013",
+        "BUS-014"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Give your adviser a plain-language description of a normal workday and the losses that would interrupt it.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "homeinsurance-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Insurance and your home business",
+          "source_publisher": "Washington Office of the Insurance Commissioner",
+          "source_url": "https://www.insurance.wa.gov/insurance-resources/business-insurance/insurance-and-your-home-business",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Insurance and your home business. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "What Business Insurance Do I Need if I Operate From Home",
+        "Describe the actual exposure",
+        "Compare coverage and exclusions",
+        "Separate obligations from preferences"
+      ],
+      "keywords": [
+        "What Business Insurance Do I Need if I Operate From Home",
+        "Describe the actual exposure",
+        "Compare coverage and exclusions",
+        "Separate obligations from preferences"
+      ],
+      "meta_title": "What Business Insurance Do I Need if I Operate From Home? | NINZ FAQ",
+      "meta_description": "Homeowners or renters coverage may not adequately cover business property, customers, or business-related liability.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/what-business-insurance-do-i-need-if-i-operate-from-home/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "What Business Insurance Do I Need if I Operate From Home?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-029",
+      "question": "Do I Need to Collect Sales Tax When Selling Products Online?",
+      "slug": "do-i-need-to-collect-sales-tax-when-selling-products-online",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Check where you have an obligation",
+      "topic_tags": [
+        "Do I Need to Collect Sales Tax When Selling Products Online",
+        "Check where you have an obligation",
+        "Separate your own store from marketplace sales",
+        "Organize the facts before configuring checkout"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Possibly. Collection depends on the states involved, your connection to each state, what you sell, and whether a marketplace collects tax for the transaction. Selling online does not create a general sales-tax exemption, and one state’s threshold should not be applied everywhere.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check where you have an obligation"
+        },
+        {
+          "type": "paragraph",
+          "text": "A connection called nexus can arise from physical presence or, in some states, sufficient economic activity. New York, for example, has rules for certain sellers with no physical presence. Its thresholds and measurement period are state-specific, not a national standard."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Separate your own store from marketplace sales"
+        },
+        {
+          "type": "paragraph",
+          "text": "A marketplace may have collection responsibilities, but that does not automatically settle your registration, filing, or direct-sale obligations. New York guidance distinguishes marketplace-provider collection from the seller’s other responsibilities. Verify the treatment in each relevant state."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Organize the facts before configuring checkout"
+        },
+        {
+          "type": "paragraph",
+          "text": "Track sales destinations, product types, sales channels, and inventory or employee locations. Use official state revenue guidance to confirm registration, taxability, rates, exemptions, and filing. Ask a qualified sales-tax professional about multistate situations before relying entirely on software settings."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Only a physical storefront creates sales-tax obligations.",
+          "explanation": "Some states also impose obligations through economic nexus."
+        },
+        {
+          "title": "A marketplace collecting tax handles every obligation.",
+          "explanation": "Direct sales and other seller responsibilities may remain."
+        }
+      ],
+      "related_faq_ids": [
+        "BUS-019",
+        "BUS-017",
+        "OPS-002"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Keep a state-by-state obligations list tied to your actual sales channels.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "salestax-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Registration requirement for businesses with no physical presence in New York State",
+          "source_publisher": "New York State Department of Taxation and Finance",
+          "source_url": "https://www.tax.ny.gov/pubs_and_bulls/publications/sales/nexus.htm",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Registration requirement for businesses with no physical presence in New York State. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        },
+        {
+          "source_id": "marketplace-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Sales tax requirements for marketplace providers",
+          "source_publisher": "New York State Department of Taxation and Finance",
+          "source_url": "https://www.tax.ny.gov/pubs_and_bulls/publications/sales/marketplace.htm",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Sales tax requirements for marketplace providers. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "Do I Need to Collect Sales Tax When Selling Products Online",
+        "Check where you have an obligation",
+        "Separate your own store from marketplace sales",
+        "Organize the facts before configuring checkout"
+      ],
+      "keywords": [
+        "Do I Need to Collect Sales Tax When Selling Products Online",
+        "Check where you have an obligation",
+        "Separate your own store from marketplace sales",
+        "Organize the facts before configuring checkout"
+      ],
+      "meta_title": "Do I Need to Collect Sales Tax When Selling Products Online? | NINZ FAQ",
+      "meta_description": "Possibly.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/do-i-need-to-collect-sales-tax-when-selling-products-online/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "Do I Need to Collect Sales Tax When Selling Products Online?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "OPS-015",
+      "question": "How Do I Know What to Charge for My Products or Services?",
+      "slug": "how-do-i-know-what-to-charge-for-my-products-or-services",
+      "category": "Business Growth & Operations",
+      "category_slug": "business-growth-operations",
+      "subcategory": "Know what each sale must support",
+      "topic_tags": [
+        "How Do I Know What to Charge for My Products or Services",
+        "Know what each sale must support",
+        "Use break-even as a planning check",
+        "Test the offer and the assumptions"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Begin with your costs, the value and scope of the offer, customer demand, and realistic sales capacity. A price needs to support the business while making sense to customers. There is no universal markup that produces the right price for every business.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Know what each sale must support"
+        },
+        {
+          "type": "paragraph",
+          "text": "Separate variable costs from ongoing fixed costs. Include materials, fees, delivery effort, and the time needed to provide the service. Do not treat every hour available as a billable hour."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Use break-even as a planning check"
+        },
+        {
+          "type": "paragraph",
+          "text": "SBA’s basic calculation divides fixed costs by price minus variable cost per unit. It estimates the sales volume needed to cover those costs. It is a planning model, not a profit guarantee, and the inputs must use a consistent period and unit."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Test the offer and the assumptions"
+        },
+        {
+          "type": "paragraph",
+          "text": "As a practical pricing exercise, compare a few price-and-volume scenarios, clearly define what is included, and track the actual time and cost of delivery. Review customer feedback and competitors’ public offers without assuming their costs match yours. Regulated pricing, tax, and disclosure requirements may also apply."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Matching the cheapest competitor guarantees a workable price.",
+          "explanation": "Their costs, scope, and business model may differ."
+        },
+        {
+          "title": "Breaking even means the business has achieved its profit goal.",
+          "explanation": "Break-even only covers the costs included in the calculation."
+        }
+      ],
+      "related_faq_ids": [
+        "OPS-014",
+        "OPS-001",
+        "BUS-033"
+      ],
+      "related_guide_ids": [
+        "guide-small-business-bookkeeping-basics"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "guide-small-business-bookkeeping-basics",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "A useful price is connected to a clear offer and realistic delivery capacity.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "pricing-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Calculate Your Break-Even Point",
+          "source_publisher": "U.S. Small Business Administration",
+          "source_url": "https://bec.www.sba.gov/",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Calculate Your Break-Even Point. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-operations"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "How Do I Know What to Charge for My Products or Services",
+        "Know what each sale must support",
+        "Use break-even as a planning check",
+        "Test the offer and the assumptions"
+      ],
+      "keywords": [
+        "How Do I Know What to Charge for My Products or Services",
+        "Know what each sale must support",
+        "Use break-even as a planning check",
+        "Test the offer and the assumptions"
+      ],
+      "meta_title": "How Do I Know What to Charge for My Products or Services? | NINZ FAQ",
+      "meta_description": "Begin with your costs, the value and scope of the offer, customer demand, and realistic sales capacity.",
+      "canonical_url": "https://ninz.me/faq/business-growth-operations/how-do-i-know-what-to-charge-for-my-products-or-services/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Growth & Operations",
+        "How Do I Know What to Charge for My Products or Services?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "OPS-016",
+      "question": "What Should I Do if My Small Business Experiences a Data Breach?",
+      "slug": "what-should-i-do-if-my-small-business-experiences-a-data-breach",
+      "category": "Business Growth & Operations",
+      "category_slug": "business-growth-operations",
+      "subcategory": "Contain the incident without destroying evidence",
+      "topic_tags": [
+        "What Should I Do if My Small Business Experiences a Data Breach",
+        "Contain the incident without destroying evidence",
+        "Determine the scope and obligations",
+        "Communicate and restore carefully"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Act promptly to limit further exposure, preserve evidence, and involve qualified technical and legal help. Identify what happened, which information and people may be affected, and which notification duties apply. Do not assume one deadline or response process covers every breach.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Contain the incident without destroying evidence"
+        },
+        {
+          "type": "paragraph",
+          "text": "FTC guidance recommends securing affected systems and mobilizing a response team. Have qualified responders direct isolation, evidence collection, and recovery. Avoid wiping devices or deleting logs in a rush to restore operations."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Determine the scope and obligations"
+        },
+        {
+          "type": "paragraph",
+          "text": "Establish the information involved, affected individuals and locations, service providers, and timing. Legal notification requirements vary by state and data type. Contact your insurer and relevant service providers under their applicable procedures; notify law enforcement and other parties as appropriate."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Communicate and restore carefully"
+        },
+        {
+          "type": "paragraph",
+          "text": "Provide accurate, useful information through a coordinated response. Avoid speculation, unsupported assurances, or disclosing additional sensitive details. Confirm vulnerabilities have been addressed before resuming affected operations, and document decisions and follow-up work."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Changing passwords always completes the response.",
+          "explanation": "The underlying exposure and notification obligations still need assessment."
+        },
+        {
+          "title": "No obvious fraud means no reporting duty.",
+          "explanation": "Applicable law depends on more than visible misuse."
+        }
+      ],
+      "related_faq_ids": [
+        "AI-061",
+        "AI-057",
+        "OPS-013"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Keep a response contact list before an incident so the first hours are spent acting, not searching for help.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "breach-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Data Breach Response: A Guide for Business",
+          "source_publisher": "Federal Trade Commission",
+          "source_url": "https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Data Breach Response: A Guide for Business. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-operations"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "What Should I Do if My Small Business Experiences a Data Breach",
+        "Contain the incident without destroying evidence",
+        "Determine the scope and obligations",
+        "Communicate and restore carefully"
+      ],
+      "keywords": [
+        "What Should I Do if My Small Business Experiences a Data Breach",
+        "Contain the incident without destroying evidence",
+        "Determine the scope and obligations",
+        "Communicate and restore carefully"
+      ],
+      "meta_title": "What Should I Do if My Small Business Experiences a Data Breach? | NINZ FAQ",
+      "meta_description": "Act promptly to limit further exposure, preserve evidence, and involve qualified technical and legal help.",
+      "canonical_url": "https://ninz.me/faq/business-growth-operations/what-should-i-do-if-my-small-business-experiences-a-data-breach/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Growth & Operations",
+        "What Should I Do if My Small Business Experiences a Data Breach?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-030",
+      "question": "When Does My Small Business Need to Issue a Form 1099-NEC?",
+      "slug": "when-does-my-small-business-need-to-issue-a-form-1099-nec",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Use the correct tax year and payment category",
+      "topic_tags": [
+        "When Does My Small Business Need to Issue a Form 1099-NEC",
+        "Use the correct tax year and payment category",
+        "Check how the payment was processed",
+        "Plan for both delivery and filing"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "For calendar-year 2026 payments, businesses generally report $2,000 or more in qualifying nonemployee service payments to a payee on Form 1099-NEC. This is a reporting threshold, not a tax-free allowance. Payee type, payment method, and exceptions affect whether the form is required.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Use the correct tax year and payment category"
+        },
+        {
+          "type": "paragraph",
+          "text": "The IRS increased the general threshold from $600 to $2,000 for payments after 2025, with inflation adjustments possible after 2026. Personal payments are generally outside this business reporting rule. Certain attorney payments and backup withholding have special treatment."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check how the payment was processed"
+        },
+        {
+          "type": "paragraph",
+          "text": "Payment-card and qualifying third-party network transactions fall under Form 1099-K reporting rules rather than being duplicated on Form 1099-NEC. Do not assume every payment app transaction has the same treatment. Collect appropriate payee information and confirm classification before filing."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Plan for both delivery and filing"
+        },
+        {
+          "type": "paragraph",
+          "text": "The general deadline is January 31 following the payment year, adjusted under applicable weekend and holiday rules. Furnishing the recipient copy and filing with the IRS are separate steps. Check electronic-filing and state requirements with your tax professional."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "The old $600 threshold applies to every year.",
+          "explanation": "Use the instructions for the payment year being reported."
+        },
+        {
+          "title": "Income below the reporting threshold is automatically tax-free.",
+          "explanation": "Information reporting and the recipient’s tax obligations are different questions."
+        }
+      ],
+      "related_faq_ids": [
+        "BUS-026",
+        "OPS-002",
+        "BUS-027"
+      ],
+      "related_guide_ids": [
+        "guide-small-business-bookkeeping-basics"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "guide-small-business-bookkeeping-basics",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Review payee records and payment methods during the year so year-end reporting is a reconciliation task.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "1099-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Instructions for Forms 1099-MISC and 1099-NEC",
+          "source_publisher": "IRS",
+          "source_url": "https://www.irs.gov/instructions/i1099mec",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Instructions for Forms 1099-MISC and 1099-NEC. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        },
+        {
+          "source_id": "1099general-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Publication 1099 (2026), General Instructions for Certain Information Returns",
+          "source_publisher": "IRS",
+          "source_url": "https://www.irs.gov/publications/p1099",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Publication 1099 (2026), General Instructions for Certain Information Returns. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "When Does My Small Business Need to Issue a Form 1099-NEC",
+        "Use the correct tax year and payment category",
+        "Check how the payment was processed",
+        "Plan for both delivery and filing"
+      ],
+      "keywords": [
+        "When Does My Small Business Need to Issue a Form 1099-NEC",
+        "Use the correct tax year and payment category",
+        "Check how the payment was processed",
+        "Plan for both delivery and filing"
+      ],
+      "meta_title": "When Does My Small Business Need to Issue a Form 1099-NEC? | NINZ FAQ",
+      "meta_description": "For calendar-year 2026 payments, businesses generally report $2,000 or more in qualifying nonemployee service payments to a payee on Form 1099-NEC.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/when-does-my-small-business-need-to-issue-a-form-1099-nec/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "When Does My Small Business Need to Issue a Form 1099-NEC?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-031",
+      "question": "What Rules Must My Small Business Follow When Sending Marketing Emails?",
+      "slug": "what-rules-must-my-small-business-follow-when-sending-marketing-emails",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Make the message transparent",
+      "topic_tags": [
+        "What Rules Must My Small Business Follow When Sending Marketing Emails",
+        "Make the message transparent",
+        "Make opting out work",
+        "Check purpose and responsibility"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "U.S. commercial email generally must comply with CAN-SPAM, including accurate sender information, honest subject lines, required identification and address information, and an effective opt-out. The law also applies to business-to-business marketing and is not limited to bulk campaigns.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Make the message transparent"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use accurate routing and sender details, a nondeceptive subject, a valid physical postal address, and clear advertising identification where required. A message to an existing customer can still be commercial email."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Make opting out work"
+        },
+        {
+          "type": "paragraph",
+          "text": "FTC guidance requires a usable opt-out for at least 30 days after sending and honoring requests within ten business days. Do not charge for unsubscribing or make the recipient navigate unnecessary steps. Keep suppression records so later imports do not restart unwanted marketing."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check purpose and responsibility"
+        },
+        {
+          "type": "paragraph",
+          "text": "A receipt or account notice is not automatically exempt when promotional material changes its primary purpose. Hiring a marketing provider does not remove your responsibility. Permission-based sending is a practical recommendation; applicable privacy rules, foreign laws, and platform policies may impose additional requirements."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Business-to-business email is exempt.",
+          "explanation": "CAN-SPAM also covers commercial messages to businesses."
+        },
+        {
+          "title": "An unsubscribe link is enough even if it does not work.",
+          "explanation": "Requests must actually be processed within the required period."
+        }
+      ],
+      "related_faq_ids": [
+        "OPS-008",
+        "OPS-010",
+        "BUS-037"
+      ],
+      "related_guide_ids": [
+        "guide-simple-customer-follow-up-system"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "guide-simple-customer-follow-up-system",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Test the unsubscribe experience as carefully as the campaign’s main link.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "email-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "CAN-SPAM Act: A Compliance Guide for Business",
+          "source_publisher": "Federal Trade Commission",
+          "source_url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "CAN-SPAM Act: A Compliance Guide for Business. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "What Rules Must My Small Business Follow When Sending Marketing Emails",
+        "Make the message transparent",
+        "Make opting out work",
+        "Check purpose and responsibility"
+      ],
+      "keywords": [
+        "What Rules Must My Small Business Follow When Sending Marketing Emails",
+        "Make the message transparent",
+        "Make opting out work",
+        "Check purpose and responsibility"
+      ],
+      "meta_title": "What Rules Must My Small Business Follow When Sending Marketing Emails? | NINZ FAQ",
+      "meta_description": "U.S.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/what-rules-must-my-small-business-follow-when-sending-marketing-emails/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "What Rules Must My Small Business Follow When Sending Marketing Emails?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-032",
+      "question": "What Workplace Posters Does My Small Business Need When Hiring Employees?",
+      "slug": "what-workplace-posters-does-my-small-business-need-when-hiring-employees",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Start with official coverage tools",
+      "topic_tags": [
+        "What Workplace Posters Does My Small Business Need When Hiring Employees",
+        "Start with official coverage tools",
+        "Check where and how employees work",
+        "Maintain a small notice inventory"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Required notices depend on the laws covering your business, employee locations, workforce size, industry, and any government-contract obligations. Use official federal and state resources to determine the applicable posters. You do not automatically need every poster offered in a commercial package.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Start with official coverage tools"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Department of Labor provides free posters and a Poster Advisor for federal DOL requirements. Coverage varies by law. The advisor does not replace checking notices required by other agencies or state and local authorities."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check where and how employees work"
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine the required location, language, size, and delivery method for each notice. Ask the relevant agency about remote workers and electronic access; an emailed PDF does not automatically replace a required physical posting."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Maintain a small notice inventory"
+        },
+        {
+          "type": "paragraph",
+          "text": "Record the notice name, source, revision date, applicable locations, and person responsible. Recheck after hiring in a new state, reaching a coverage threshold, or receiving an official update. Verify unexpected payment demands against the agency’s own site."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Every employer must display every federal poster.",
+          "explanation": "The underlying law determines coverage."
+        },
+        {
+          "title": "Official posters must be purchased from a vendor.",
+          "explanation": "Many required notices are available free from the issuing agencies."
+        }
+      ],
+      "related_faq_ids": [
+        "BUS-026",
+        "BUS-014",
+        "BUS-035"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Use a location-based checklist so notices follow your workforce as it grows.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "posters-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Workplace Posters",
+          "source_publisher": "U.S. Department of Labor",
+          "source_url": "https://www.dol.gov/general/topics/posters",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Workplace Posters. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "What Workplace Posters Does My Small Business Need When Hiring Employees",
+        "Start with official coverage tools",
+        "Check where and how employees work",
+        "Maintain a small notice inventory"
+      ],
+      "keywords": [
+        "What Workplace Posters Does My Small Business Need When Hiring Employees",
+        "Start with official coverage tools",
+        "Check where and how employees work",
+        "Maintain a small notice inventory"
+      ],
+      "meta_title": "What Workplace Posters Does My Small Business Need When Hiring Employees? | NINZ FAQ",
+      "meta_description": "Required notices depend on the laws covering your business, employee locations, workforce size, industry, and any government-contract obligations.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/what-workplace-posters-does-my-small-business-need-when-hiring-employees/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "What Workplace Posters Does My Small Business Need When Hiring Employees?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "OPS-017",
+      "question": "How Can I Recognize and Avoid Fake Business Invoices?",
+      "slug": "how-can-i-recognize-and-avoid-fake-business-invoices",
+      "category": "Business Growth & Operations",
+      "category_slug": "business-growth-operations",
+      "subcategory": "Match the invoice to the underlying work",
+      "topic_tags": [
+        "How Can I Recognize and Avoid Fake Business Invoices",
+        "Match the invoice to the underlying work",
+        "Verify unusual requests through a trusted channel",
+        "Make it easy to pause payment"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Check each invoice against a real purchase, the agreed supplier, and evidence of delivery before paying. Unexpected charges, urgent threats, and changed payment instructions deserve independent verification. A familiar logo, sender name, or invoice format does not prove a bill is genuine.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Match the invoice to the underlying work"
+        },
+        {
+          "type": "paragraph",
+          "text": "FTC guidance warns about invented bills, directory listings, and unordered merchandise. As a practical control, match the supplier, purchase authorization, amount, and delivery record. Ask the person who ordered the work to confirm discrepancies."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Verify unusual requests through a trusted channel"
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not use contact details in a suspicious message to verify that same message. Use a previously confirmed supplier contact. Give special attention to requests for new bank details, secrecy, gift cards, cryptocurrency, or rushed transfers."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Make it easy to pause payment"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assign invoice approval responsibilities and encourage staff to raise concerns without penalty. If money has been sent, promptly contact the payment provider about recovery options and preserve the invoice and communications. Report suspected fraud to appropriate authorities."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "An invoice with my business name must be legitimate.",
+          "explanation": "Scammers can obtain public business details."
+        },
+        {
+          "title": "A busy month is a reason to skip verification.",
+          "explanation": "Predictable approval steps are especially useful when people are rushed."
+        }
+      ],
+      "related_faq_ids": [
+        "AI-061",
+        "OPS-002",
+        "OPS-016"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "One independent confirmation can prevent a convincing document from becoming an unauthorized payment.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "invoice-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Scams and Your Small Business: A Guide for Business",
+          "source_publisher": "Federal Trade Commission",
+          "source_url": "https://www.ftc.gov/business-guidance/resources/scams-your-small-business-guide-business",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Scams and Your Small Business: A Guide for Business. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-operations"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "How Can I Recognize and Avoid Fake Business Invoices",
+        "Match the invoice to the underlying work",
+        "Verify unusual requests through a trusted channel",
+        "Make it easy to pause payment"
+      ],
+      "keywords": [
+        "How Can I Recognize and Avoid Fake Business Invoices",
+        "Match the invoice to the underlying work",
+        "Verify unusual requests through a trusted channel",
+        "Make it easy to pause payment"
+      ],
+      "meta_title": "How Can I Recognize and Avoid Fake Business Invoices? | NINZ FAQ",
+      "meta_description": "Check each invoice against a real purchase, the agreed supplier, and evidence of delivery before paying.",
+      "canonical_url": "https://ninz.me/faq/business-growth-operations/how-can-i-recognize-and-avoid-fake-business-invoices/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Growth & Operations",
+        "How Can I Recognize and Avoid Fake Business Invoices?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-033",
+      "question": "What Advertising Claims Can My Small Business Legally Make?",
+      "slug": "what-advertising-claims-can-my-small-business-legally-make",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Review the whole impression",
+      "topic_tags": [
+        "What Advertising Claims Can My Small Business Legally Make",
+        "Review the whole impression",
+        "Match the evidence to the promise",
+        "Use a claim checklist"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Advertising claims must be truthful, nondeceptive, and supported by an appropriate basis before publication. Consider both what the words say and what customers reasonably understand from the overall message. Specialized products and state laws may impose additional requirements.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Review the whole impression"
+        },
+        {
+          "type": "paragraph",
+          "text": "FTC guidance addresses express claims, implied claims, and important omissions. Photos, headlines, comparisons, and testimonials can convey promises even when the wording avoids a direct guarantee."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Match the evidence to the promise"
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep support for objective claims before an ad runs. Health, safety, and other specialized claims may require particular evidence. A satisfied-customer quote or money-back guarantee does not substitute for necessary substantiation."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Use a claim checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "As a practical review, write each factual promise beside the evidence supporting it, its limitations, and the person responsible for checking it. Make material qualifications clear and close to the claim. Seek qualified review for regulated products or claims you cannot confidently support."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "A disclaimer fixes any headline.",
+          "explanation": "The overall message must still avoid misleading customers."
+        },
+        {
+          "title": "AI-generated copy is exempt from advertising rules.",
+          "explanation": "The business remains responsible for claims it publishes."
+        }
+      ],
+      "related_faq_ids": [
+        "AI-048",
+        "AI-060",
+        "PRC-018"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "If you cannot explain what supports a promise, narrow or remove it before publishing.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "ads-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Advertising FAQs: A Guide for Small Business",
+          "source_publisher": "Federal Trade Commission",
+          "source_url": "https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Advertising FAQs: A Guide for Small Business. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "What Advertising Claims Can My Small Business Legally Make",
+        "Review the whole impression",
+        "Match the evidence to the promise",
+        "Use a claim checklist"
+      ],
+      "keywords": [
+        "What Advertising Claims Can My Small Business Legally Make",
+        "Review the whole impression",
+        "Match the evidence to the promise",
+        "Use a claim checklist"
+      ],
+      "meta_title": "What Advertising Claims Can My Small Business Legally Make? | NINZ FAQ",
+      "meta_description": "Advertising claims must be truthful, nondeceptive, and supported by an appropriate basis before publication.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/what-advertising-claims-can-my-small-business-legally-make/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "What Advertising Claims Can My Small Business Legally Make?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "PRC-018",
+      "question": "Can My Small Business Offer Discounts or Incentives in Exchange for Customer Reviews?",
+      "slug": "can-my-small-business-offer-discounts-or-incentives-in-exchange-for-customer-reviews",
+      "category": "Business Profiles, Reviews & Credibility",
+      "category_slug": "business-profiles-reviews-credibility",
+      "subcategory": "Separate sentiment from honest feedback",
+      "topic_tags": [
+        "Can My Small Business Offer Discounts or Incentives in Exchange for Customer Reviews",
+        "Separate sentiment from honest feedback",
+        "Check disclosure and platform restrictions",
+        "Choose a clear request process"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Rules differ by platform and by the type of incentive. The FTC prohibits incentives conditioned, explicitly or implicitly, on positive or negative sentiment. A neutral incentive is not automatically permitted everywhere, and material incentives may require disclosure. Check the review platform’s rules before offering anything.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Separate sentiment from honest feedback"
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the FTC review rule, a benefit cannot depend on a five-star rating or another specified sentiment. A disclosure does not make that arrangement permissible. Wording that implies praise is required can also create a problem."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check disclosure and platform restrictions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Even a reward for any honest review can raise disclosure or deception concerns. Some platforms prohibit incentivized reviews altogether. Use the existing NINZ Google-review FAQ for Google-specific requests; federal compliance alone does not guarantee platform compliance."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Choose a clear request process"
+        },
+        {
+          "type": "paragraph",
+          "text": "A practical default is to ask actual customers for voluntary, honest feedback without a reward or pressure. If considering an incentive elsewhere, document the platform rule, the neutral terms, required disclosures, and legal review. Do not selectively invite only customers expected to praise the business."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Disclosing a discount makes a paid five-star review acceptable.",
+          "explanation": "Disclosure does not cure sentiment-conditioned incentives."
+        },
+        {
+          "title": "An honest-review incentive is permitted on every platform.",
+          "explanation": "Platform rules can be stricter than the federal rule."
+        }
+      ],
+      "related_faq_ids": [
+        "PRC-014",
+        "PRC-015",
+        "PRC-017"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Trustworthy feedback is more useful when the request does not steer the customer toward a predetermined answer.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "reviews-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "The Consumer Reviews and Testimonials Rule: Questions and Answers",
+          "source_publisher": "Federal Trade Commission",
+          "source_url": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "The Consumer Reviews and Testimonials Rule: Questions and Answers. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        },
+        {
+          "source_id": "reviewguide-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Soliciting and Paying for Online Reviews: A Guide for Marketers",
+          "source_publisher": "Federal Trade Commission",
+          "source_url": "https://www.ftc.gov/business-guidance/resources/soliciting-paying-online-reviews-guide-marketers",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Soliciting and Paying for Online Reviews: A Guide for Marketers. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "Can My Small Business Offer Discounts or Incentives in Exchange for Customer Reviews",
+        "Separate sentiment from honest feedback",
+        "Check disclosure and platform restrictions",
+        "Choose a clear request process"
+      ],
+      "keywords": [
+        "Can My Small Business Offer Discounts or Incentives in Exchange for Customer Reviews",
+        "Separate sentiment from honest feedback",
+        "Check disclosure and platform restrictions",
+        "Choose a clear request process"
+      ],
+      "meta_title": "Can My Small Business Offer Discounts or Incentives in Exchange for Customer Reviews? | NINZ FAQ",
+      "meta_description": "Rules differ by platform and by the type of incentive.",
+      "canonical_url": "https://ninz.me/faq/business-profiles-reviews-credibility/can-my-small-business-offer-discounts-or-incentives-in-exchange-for-customer-reviews/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Profiles, Reviews & Credibility",
+        "Can My Small Business Offer Discounts or Incentives in Exchange for Customer Reviews?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-034",
+      "question": "Does My Small Business Have to Allow Service Animals Inside?",
+      "slug": "does-my-small-business-have-to-allow-service-animals-inside",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Use the permitted questions",
+      "topic_tags": [
+        "Does My Small Business Have to Allow Service Animals Inside",
+        "Use the permitted questions",
+        "Know the limits",
+        "Train staff before a difficult interaction"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Businesses covered by ADA Title III generally must allow a person with a disability to bring a trained service dog into public areas, even under a no-pets policy. Emotional support alone does not meet the ADA service-dog definition. State or local protections can be broader.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Use the permitted questions"
+        },
+        {
+          "type": "paragraph",
+          "text": "If the role is not apparent, staff may ask whether the dog is required because of a disability and what task it is trained to perform. They may not demand certification, ask for the diagnosis, or require a task demonstration."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Know the limits"
+        },
+        {
+          "type": "paragraph",
+          "text": "DOJ guidance permits removal in specific circumstances, such as a dog that is not housebroken or is out of control and the handler does not regain control. Do not impose a special service-animal surcharge. If removal is justified, offer the person an opportunity to obtain goods or services without the animal."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Train staff before a difficult interaction"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review public-area access, safe escalation, and state rules. ADA rules also separately address trained miniature horses through reasonable-modification considerations. Employee accommodation and housing situations involve different legal frameworks and should not be decided using this customer-access summary alone."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "A no-pets sign excludes service dogs.",
+          "explanation": "Service animals are not pets under these ADA rules."
+        },
+        {
+          "title": "Every service dog must carry an official certificate.",
+          "explanation": "DOJ does not permit demanding service-dog certification for access."
+        }
+      ],
+      "related_faq_ids": [
+        "VIS-023",
+        "BUS-014"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Give staff a calm, consistent response process that respects access and avoids unnecessary questions.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "animals-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "ADA Requirements: Service Animals",
+          "source_publisher": "U.S. Department of Justice",
+          "source_url": "https://www.ada.gov/resources/service-animals-2010-requirements/",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "ADA Requirements: Service Animals. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "Does My Small Business Have to Allow Service Animals Inside",
+        "Use the permitted questions",
+        "Know the limits",
+        "Train staff before a difficult interaction"
+      ],
+      "keywords": [
+        "Does My Small Business Have to Allow Service Animals Inside",
+        "Use the permitted questions",
+        "Know the limits",
+        "Train staff before a difficult interaction"
+      ],
+      "meta_title": "Does My Small Business Have to Allow Service Animals Inside? | NINZ FAQ",
+      "meta_description": "Businesses covered by ADA Title III generally must allow a person with a disability to bring a trained service dog into public areas, even under a no-pets policy.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/does-my-small-business-have-to-allow-service-animals-inside/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "Does My Small Business Have to Allow Service Animals Inside?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-035",
+      "question": "When Must My Small Business Report a Workplace Injury to OSHA?",
+      "slug": "when-must-my-small-business-report-a-workplace-injury-to-osha",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Distinguish reporting from recordkeeping",
+      "topic_tags": [
+        "When Must My Small Business Report a Workplace Injury to OSHA",
+        "Distinguish reporting from recordkeeping",
+        "Check the event timing and jurisdiction",
+        "Have the reporting route ready"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Under federal OSHA reporting rules, covered employers generally must report a work-related fatality within eight hours and an inpatient hospitalization, amputation, or loss of an eye within 24 hours. These duties can apply even when a small business is exempt from routine OSHA injury logs.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Distinguish reporting from recordkeeping"
+        },
+        {
+          "type": "paragraph",
+          "text": "A severe-event report, routine injury logs, workers’ compensation notices, and internal documentation are separate obligations. Emergency-room treatment alone is not the same as formal inpatient admission for care or treatment."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check the event timing and jurisdiction"
+        },
+        {
+          "type": "paragraph",
+          "text": "Federal rules generally require fatality reporting when death occurs within 30 days of the work-related incident, and reporting of the specified nonfatal events when they occur within 24 hours of the incident. Rules address when the employer learns of the event or its work-relatedness. State-plan reporting requirements may differ."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Have the reporting route ready"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use OSHA’s official reporting page, local office, or published reporting number, or the applicable state-plan process. Record who is responsible for making the report and supplying incident details. Get medical assistance first; do not wait for a routine insurance review to evaluate an urgent reporting duty."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "A small business exempt from OSHA logs never reports injuries.",
+          "explanation": "Severe-event reporting can still apply."
+        },
+        {
+          "title": "Telling an insurance carrier always satisfies OSHA.",
+          "explanation": "OSHA and insurance reporting are different processes."
+        }
+      ],
+      "related_faq_ids": [
+        "OPS-013",
+        "BUS-032",
+        "BUS-014"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Keep the responsible person and reporting route in the emergency plan, where they can be found quickly.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "osha-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Report a Fatality or Severe Injury",
+          "source_publisher": "OSHA",
+          "source_url": "https://www.osha.gov/report",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Report a Fatality or Severe Injury. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        },
+        {
+          "source_id": "oshareg-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "29 CFR 1904.39: Reporting fatalities and severe injuries",
+          "source_publisher": "OSHA",
+          "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "29 CFR 1904.39: Reporting fatalities and severe injuries. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "When Must My Small Business Report a Workplace Injury to OSHA",
+        "Distinguish reporting from recordkeeping",
+        "Check the event timing and jurisdiction",
+        "Have the reporting route ready"
+      ],
+      "keywords": [
+        "When Must My Small Business Report a Workplace Injury to OSHA",
+        "Distinguish reporting from recordkeeping",
+        "Check the event timing and jurisdiction",
+        "Have the reporting route ready"
+      ],
+      "meta_title": "When Must My Small Business Report a Workplace Injury to OSHA? | NINZ FAQ",
+      "meta_description": "Under federal OSHA reporting rules, covered employers generally must report a work-related fatality within eight hours and an inpatient hospitalization, amputation, or loss of an eye within 24 hours.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/when-must-my-small-business-report-a-workplace-injury-to-osha/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "When Must My Small Business Report a Workplace Injury to OSHA?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-036",
+      "question": "What Rules Apply When My Small Business Sells Gift Cards?",
+      "slug": "what-rules-apply-when-my-small-business-sells-gift-cards",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Understand the federal baseline",
+      "topic_tags": [
+        "What Rules Apply When My Small Business Sells Gift Cards",
+        "Understand the federal baseline",
+        "Review fees and disclosures",
+        "Check state requirements and your records"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Covered gift cards and certificates are subject to federal restrictions on expiration, certain fees, and disclosures, plus potentially stricter state rules. Product design matters: a sold gift card, promotional award, and general-use prepaid account may have different treatment. Review the terms before launch.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Understand the federal baseline"
+        },
+        {
+          "type": "paragraph",
+          "text": "Regulation E generally protects underlying funds for at least five years from the relevant issue or last-load date, subject to the rule’s definitions and exceptions. Card expiration and expiration of the funds are different concepts."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Review fees and disclosures"
+        },
+        {
+          "type": "paragraph",
+          "text": "For covered cards, dormancy, inactivity, or service fees generally require at least a year without activity, required disclosures, and no more than one such fee per calendar month. Do not assume labeling a charge differently avoids the rule."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check state requirements and your records"
+        },
+        {
+          "type": "paragraph",
+          "text": "State law can add restrictions or address redemption and unclaimed balances. Confirm the rules for your program with a qualified adviser and provider. As a practical step, keep records of issuance, reloads, redemptions, remaining value, and the terms provided to buyers."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "The date printed on a card always ends the customer’s rights.",
+          "explanation": "The funds can have protections beyond a card’s printed date."
+        },
+        {
+          "title": "A gift-card provider automatically settles every state obligation.",
+          "explanation": "The business should verify its program’s responsibilities."
+        }
+      ],
+      "related_faq_ids": [
+        "BUS-033",
+        "OPS-002",
+        "BUS-014"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Choose clear terms you can consistently explain and administer before selling the first card.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "gift-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Regulation E, Section 1005.20: Gift cards and gift certificates",
+          "source_publisher": "Consumer Financial Protection Bureau",
+          "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/20/",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Regulation E, Section 1005.20: Gift cards and gift certificates. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "What Rules Apply When My Small Business Sells Gift Cards",
+        "Understand the federal baseline",
+        "Review fees and disclosures",
+        "Check state requirements and your records"
+      ],
+      "keywords": [
+        "What Rules Apply When My Small Business Sells Gift Cards",
+        "Understand the federal baseline",
+        "Review fees and disclosures",
+        "Check state requirements and your records"
+      ],
+      "meta_title": "What Rules Apply When My Small Business Sells Gift Cards? | NINZ FAQ",
+      "meta_description": "Covered gift cards and certificates are subject to federal restrictions on expiration, certain fees, and disclosures, plus potentially stricter state rules.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/what-rules-apply-when-my-small-business-sells-gift-cards/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "What Rules Apply When My Small Business Sells Gift Cards?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "BUS-037",
+      "question": "Can My Small Business Send Promotional Text Messages to Customers?",
+      "slug": "can-my-small-business-send-promotional-text-messages-to-customers",
+      "category": "Business Registration & Compliance",
+      "category_slug": "business-registration-compliance",
+      "subcategory": "Confirm what permission you have",
+      "topic_tags": [
+        "Can My Small Business Send Promotional Text Messages to Customers",
+        "Confirm what permission you have",
+        "Make stopping messages straightforward",
+        "Check the whole workflow"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Yes, if the campaign complies with applicable consent, do-not-call, identification, and opt-out rules. Under the TCPA and FCC rules, marketing texts sent using covered automated technology generally require prior express written consent. A customer’s phone number alone is not blanket permission for promotional texting.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Confirm what permission you have"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the sending technology, message purpose, recipient, and applicable federal and state rules. Keep a record of the consent language, number, date, and method. Do not assume a purchase, appointment, or permission for service updates authorizes every marketing campaign."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Make stopping messages straightforward"
+        },
+        {
+          "type": "paragraph",
+          "text": "Provide a clear way to opt out and promptly suppress promotional sends after a valid request. FCC rules address consent revocation and confirmation messages. A practical approach is to stop marketing immediately when requested rather than use a legal maximum as an operating target."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check the whole workflow"
+        },
+        {
+          "type": "paragraph",
+          "text": "Have your provider and qualified adviser review applicable do-not-call restrictions, sending times, registration or carrier requirements, and state rules. Separate customer-service notices from advertising and test suppression across every connected campaign. Platform registration alone is not consent."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Existing customers can always be texted promotional offers.",
+          "explanation": "The relationship does not automatically provide every required permission."
+        },
+        {
+          "title": "A texting service assumes all legal responsibility.",
+          "explanation": "The business still needs an appropriate consent and compliance process."
+        }
+      ],
+      "related_faq_ids": [
+        "BUS-031",
+        "OPS-010",
+        "AI-057"
+      ],
+      "related_guide_ids": [
+        "guide-simple-customer-follow-up-system"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "guide-simple-customer-follow-up-system",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Keep proof of permission and proof that an opt-out actually stops the next campaign.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "sms-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "47 CFR 64.1200: Delivery restrictions",
+          "source_publisher": "Federal Communications Commission / eCFR",
+          "source_url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "47 CFR 64.1200: Delivery restrictions. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-compliance"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "Can My Small Business Send Promotional Text Messages to Customers",
+        "Confirm what permission you have",
+        "Make stopping messages straightforward",
+        "Check the whole workflow"
+      ],
+      "keywords": [
+        "Can My Small Business Send Promotional Text Messages to Customers",
+        "Confirm what permission you have",
+        "Make stopping messages straightforward",
+        "Check the whole workflow"
+      ],
+      "meta_title": "Can My Small Business Send Promotional Text Messages to Customers? | NINZ FAQ",
+      "meta_description": "Yes, if the campaign complies with applicable consent, do-not-call, identification, and opt-out rules.",
+      "canonical_url": "https://ninz.me/faq/business-registration-compliance/can-my-small-business-send-promotional-text-messages-to-customers/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Registration & Compliance",
+        "Can My Small Business Send Promotional Text Messages to Customers?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "OPS-018",
+      "question": "What Should My Small Business Do if a Disaster Interrupts Operations?",
+      "slug": "what-should-my-small-business-do-if-a-disaster-interrupts-operations",
+      "category": "Business Growth & Operations",
+      "category_slug": "business-growth-operations",
+      "subcategory": "Stabilize and document",
+      "topic_tags": [
+        "What Should My Small Business Do if a Disaster Interrupts Operations",
+        "Stabilize and document",
+        "Restore essential work in a realistic order",
+        "Check current assistance directly"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "Protect people first, follow official safety instructions, and activate your continuity plan. Assess which services can safely continue, contact your insurer, document losses and expenses, and communicate realistic updates. Recovery assistance depends on the event, location, program, and eligibility.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Stabilize and document"
+        },
+        {
+          "type": "paragraph",
+          "text": "As a practical recovery sequence, confirm staff safety, identify a decision-maker, and record disrupted services and urgent obligations. Preserve useful photos, receipts, inventory records, and communications when safe. Ask the insurer about documentation and repairs before making assumptions about coverage."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Restore essential work in a realistic order"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prioritize safe operations, customer commitments, supplier coordination, and cash needs. Explain closures or delays clearly and avoid reopening promises you cannot support. Use alternate locations or systems only after checking safety, data access, and any operating requirements."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Check current assistance directly"
+        },
+        {
+          "type": "paragraph",
+          "text": "SBA disaster programs can include physical-damage and economic-injury loans tied to declared disasters and eligibility rules. Assistance is not automatic, and a loan is not a grant. Verify the current declaration, deadlines, terms, and application destination on official sites."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Every disaster loss is automatically covered or reimbursed.",
+          "explanation": "Coverage and program eligibility depend on the facts and terms."
+        },
+        {
+          "title": "Recovery is only about repairing the building.",
+          "explanation": "Customer obligations, records, suppliers, and cash flow also affect continuity."
+        }
+      ],
+      "related_faq_ids": [
+        "OPS-013",
+        "OPS-014",
+        "OPS-019"
+      ],
+      "related_guide_ids": [
+        "learning-center"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "learning-center",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Keep a recovery action list with an owner, the next decision, and the information needed to make it.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "disaster-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "SBA disaster assistance",
+          "source_publisher": "U.S. Small Business Administration",
+          "source_url": "https://www.sba.gov/disaster/",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "SBA disaster assistance. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-operations"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "What Should My Small Business Do if a Disaster Interrupts Operations",
+        "Stabilize and document",
+        "Restore essential work in a realistic order",
+        "Check current assistance directly"
+      ],
+      "keywords": [
+        "What Should My Small Business Do if a Disaster Interrupts Operations",
+        "Stabilize and document",
+        "Restore essential work in a realistic order",
+        "Check current assistance directly"
+      ],
+      "meta_title": "What Should My Small Business Do if a Disaster Interrupts Operations? | NINZ FAQ",
+      "meta_description": "Protect people first, follow official safety instructions, and activate your continuity plan.",
+      "canonical_url": "https://ninz.me/faq/business-growth-operations/what-should-my-small-business-do-if-a-disaster-interrupts-operations/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Growth & Operations",
+        "What Should My Small Business Do if a Disaster Interrupts Operations?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
+    },
+    {
+      "faq_id": "OPS-019",
+      "question": "What Must My Online Store Do When an Order Cannot Ship on Time?",
+      "slug": "what-must-my-online-store-do-when-an-order-cannot-ship-on-time",
+      "category": "Business Growth & Operations",
+      "category_slug": "business-growth-operations",
+      "subcategory": "Set promises you can support",
+      "topic_tags": [
+        "What Must My Online Store Do When an Order Cannot Ship on Time",
+        "Set promises you can support",
+        "Handle consent and refunds correctly",
+        "Track the exception through completion"
+      ],
+      "content_status": "published",
+      "opening_context": "Start with clear information, then choose a practical next step for your business.",
+      "short_answer": "For merchandise covered by the FTC’s Mail, Internet, or Telephone Order Merchandise Rule, promptly notify the customer and follow the rule’s delay-consent or cancellation-and-refund process. Do not silently extend the shipping date. If no shipping time was stated, the general baseline is 30 days.",
+      "detailed_explanation": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Set promises you can support"
+        },
+        {
+          "type": "paragraph",
+          "text": "You need a reasonable basis for the advertised shipping time. When a delay becomes apparent, communicate before the applicable deadline and provide a revised date when you can reasonably support one, along with the cancellation and refund option."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Handle consent and refunds correctly"
+        },
+        {
+          "type": "paragraph",
+          "text": "The rule distinguishes initial, longer, indefinite, and repeated delays. Do not assume silence always means consent. If you cannot obtain the required consent or cannot fulfill the order, cancel and provide the required prompt refund rather than unilaterally substituting store credit."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Track the exception through completion"
+        },
+        {
+          "type": "paragraph",
+          "text": "As a practical workflow, record the original promise, notice date, customer response, revised commitment, and refund or shipment outcome. Review supplier and inventory information before accepting more orders with the same unsupported promise. Other consumer-protection requirements may also apply."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Educational scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "NINZ provides general business education, not legal, tax, accounting, insurance, or other professional advice. Requirements can vary by location, industry, and circumstances. Verify current requirements with the responsible agency and a qualified professional."
+        }
+      ],
+      "common_misconceptions": [
+        {
+          "title": "Changing the date on the website updates an existing order.",
+          "explanation": "The affected customer still needs the required delay process."
+        },
+        {
+          "title": "A store-credit offer always replaces a required refund.",
+          "explanation": "The applicable refund obligation must be honored."
+        }
+      ],
+      "related_faq_ids": [
+        "OPS-008",
+        "BUS-033",
+        "OPS-018"
+      ],
+      "related_guide_ids": [
+        "guide-simple-customer-follow-up-system"
+      ],
+      "related_resource_ids": [],
+      "continue_your_journey": {
+        "heading": "Put the answer into a practical routine.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use the connected learning resource to choose a next step for your business."
+          }
+        ],
+        "id": "guide-simple-customer-follow-up-system",
+        "button_text": "Continue Learning"
+      },
+      "ninz_insight": "Assign one person to each delayed order until it is shipped or properly refunded.",
+      "source_required": true,
+      "sources": [
+        {
+          "source_id": "shipping-20261130",
+          "source_type": "government guidance or regulation",
+          "source_title": "Business Guide to the Mail, Internet, or Telephone Order Merchandise Rule",
+          "source_publisher": "Federal Trade Commission",
+          "source_url": "https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule",
+          "date_accessed": "2026-11-30",
+          "supported_claims": [
+            "Business Guide to the Mail, Internet, or Telephone Order Merchandise Rule. Practical workflows and examples are NINZ educational suggestions."
+          ],
+          "verification_status": "verified",
+          "verification_notes": "Primary source reviewed for the November 2026 approved content release."
+        }
+      ],
+      "content_risk": [
+        "business-operations"
+      ],
+      "review_type": "source_review",
+      "update_sensitivity": "high",
+      "last_reviewed": "2026-11-30",
+      "next_review_due": "2027-02-28",
+      "review_frequency": "quarterly",
+      "search_aliases": [
+        "What Must My Online Store Do When an Order Cannot Ship on Time",
+        "Set promises you can support",
+        "Handle consent and refunds correctly",
+        "Track the exception through completion"
+      ],
+      "keywords": [
+        "What Must My Online Store Do When an Order Cannot Ship on Time",
+        "Set promises you can support",
+        "Handle consent and refunds correctly",
+        "Track the exception through completion"
+      ],
+      "meta_title": "What Must My Online Store Do When an Order Cannot Ship on Time? | NINZ FAQ",
+      "meta_description": "For merchandise covered by the FTC’s Mail, Internet, or Telephone Order Merchandise Rule, promptly notify the customer and follow the rule’s delay-consent or cancellation-and-refund process.",
+      "canonical_url": "https://ninz.me/faq/business-growth-operations/what-must-my-online-store-do-when-an-order-cannot-ship-on-time/",
+      "schema_type": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumb_data": [
+        "Learning Center",
+        "Business Growth & Operations",
+        "What Must My Online Store Do When an Order Cannot Ship on Time?"
+      ],
+      "organization_reference": "https://ninz.me/#organization",
+      "verification_status": "source_review_complete",
+      "verification_notes": "Approved topic screened against the existing library. Primary sources reviewed November 30, 2026; educational suggestions distinguished from requirements."
     }
   ]
 };
