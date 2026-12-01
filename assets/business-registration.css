@@ -69,7 +69,6 @@
 
 .state-search-row input:focus-visible,
 .state-search-row button:focus-visible,
-.state-card a:focus-visible,
 .official-action:focus-visible {
   outline: 3px solid var(--gold);
   outline-offset: 3px;
@@ -86,7 +85,8 @@
 
 .state-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  grid-auto-rows: 1fr;
   gap: .8rem;
   margin: 0;
   padding: 0;
@@ -96,78 +96,74 @@
 .state-item[hidden] { display: none !important; }
 
 .state-card {
-  min-height: 94px;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) .65rem;
+  align-content: center;
   align-items: center;
-  justify-content: space-between;
-  gap: .75rem;
+  gap: .4rem .75rem;
+  height: 100%;
   padding: 1rem;
-  border: 1px solid var(--line);
+  border: 1px solid var(--gold);
   border-radius: 10px;
   background: var(--white);
-}
-
-.state-card > span:first-child,
-.state-card > span:first-child > a {
-  min-width: 0;
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  justify-content: center;
-  gap: .35rem;
-}
-
-.state-card > span:first-child > a { width: 100%; }
-
-.state-card > span:first-child > strong {
-  display: block;
   color: var(--charcoal);
-  font-weight: 800;
-  line-height: 1.2;
+  box-shadow: 0 9px 28px rgba(30, 30, 30, .09);
+  text-decoration: none;
 }
 
-.state-card a {
-  display: inline-flex;
-  min-height: 44px;
-  align-items: flex-start;
-  color: var(--charcoal);
+.state-card > span { grid-column: 1; }
+
+.state-card::after {
+  content: "";
+  grid-column: 2;
+  grid-row: 1 / 4;
+  width: .5rem;
+  height: .5rem;
+  border: solid var(--gold-text);
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+
+.state-card:hover,
+.state-card:focus-visible {
+  background: var(--warm-white);
+  border-color: var(--gold-text);
+}
+
+.state-card:focus-visible {
+  outline: 3px solid var(--gold-text);
+  outline-offset: 3px;
+}
+
+.state-name {
   font-weight: 800;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
+  font-size: 1.06rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
 }
 
 .state-code {
-  display: block;
   color: var(--soft-gray);
   font-size: .82rem;
   font-weight: 800;
-  line-height: 1;
+  line-height: 1.2;
   letter-spacing: .09em;
 }
 
 .state-status {
-  padding: .3rem .5rem;
+  justify-self: start;
+  max-width: 100%;
+  margin-top: .15rem;
+  padding: .3rem .6rem;
   border-radius: 999px;
-  background: #eeece6;
-  color: #5c5c5c;
-  font-size: .72rem;
-  font-weight: 800;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  flex: 0 0 auto;
-  align-self: center;
+  font-size: .75rem;
+  line-height: 1.35;
+  font-weight: 700;
+  overflow-wrap: anywhere;
 }
 
-.state-card.is-published {
-  border-color: var(--gold);
-  box-shadow: 0 9px 28px rgba(30, 30, 30, .09);
-}
-
-.state-card.is-published .state-status {
-  background: var(--gold);
-  color: #1E1E1E;
-}
+.state-status-guide { background: #E9D59E; color: #49380F; }
+.state-status-resources { background: #E7E9EC; color: #343940; }
 
 .navigator-notice {
   margin-top: clamp(3.5rem, 7vw, 6rem);
@@ -280,14 +276,12 @@
 .source-register li + li { margin-top: .85rem; }
 
 @media (max-width: 900px) {
-  .state-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .state-finder,
   .guide-intro-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 600px) {
   .navigator-hero { padding-top: 4rem; padding-bottom: 4rem; }
-  .state-grid { grid-template-columns: 1fr; }
   .state-search-row { grid-template-columns: 1fr; }
   .state-search-row button { width: 100%; }
   .guide-step { grid-template-columns: 1fr; }
